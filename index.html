@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{CLINIC_NAME}} - Zahnarztpraxis in {{CLINIC_CITY}}</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Smooth scrolling behavior */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <svg class="w-8 h-8 text-brand-600" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M7.5 10.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5z"/><path d="M16.5 10.5c.83 0 1.5-.67 1.5-1.5s-.67-1.5-1.5-1.5-1.5.67-1.5 1.5.67 1.5 1.5 1.5z"/><path d="M6 14h12"/></svg>
+                <span class="font-bold text-xl tracking-tight text-slate-900">{{CLINIC_NAME}}</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#leistungen" class="hover:text-brand-600 transition">Leistungen</a>
+                <a href="#philosophie" class="hover:text-brand-600 transition">Philosophie</a>
+                <a href="#team" class="hover:text-brand-600 transition">Über uns</a>
+                <a href="#kontakt" class="hover:text-brand-600 transition">Kontakt</a>
+            </nav>
+            <div>
+                <a href="#termin" class="inline-flex items-center justify-center px-5 h-11 text-sm font-medium text-white bg-brand-600 hover:bg-brand-700 rounded-full shadow-sm transition">
+                    Termin vereinbaren
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-white pt-12 pb-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-brand-50 text-brand-700 border border-brand-100">
+                    Moderne Zahnmedizin in {{CLINIC_CITY}}
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+                    Ihr strahlendes Lächeln ist unsere Leidenschaft
+                </h1>
+                <p class="text-lg text-slate-500 max-w-2xl mx-auto lg:mx-0">
+                    Willkommen bei {{CLINIC_NAME}}. Wir bieten Ihnen erstklassige zahnmedizinische Versorgung in einer entspannten, angstfreien Atmosphäre. Erleben Sie sanfte Behandlungen auf dem neuesten Stand der Technik.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#termin" class="inline-flex items-center justify-center px-8 h-14 text-base font-medium text-white bg-brand-600 hover:bg-brand-700 rounded-full shadow-md transition">
+                        Online-Termin buchen
+                    </a>
+                    <a href="tel:{{CLINIC_PHONE}}" class="inline-flex items-center justify-center px-8 h-14 text-base font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-full transition">
+                        <span>Anrufen: {{CLINIC_PHONE}}</span>
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="aspect-[4/3] rounded-3xl bg-slate-100 overflow-hidden shadow-xl border border-slate-200 flex items-center justify-center">
+                    <svg class="w-16 h-16 text-slate-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-10.5h16.5M2.25 9h19.5M4.5 21V9m15 12V9M6.75 21V9m4.5 21V9m4.5 21V9M12 3v3m0 0a3 3 0 100-6 3 3 0 000 6z"/></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leistungen" class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Unsere zahnmedizinischen Leistungen</h2>
+                <p class="text-slate-500">Von der Prophylaxe bis zum hochwertigen Zahnersatz – wir decken das gesamte Spektrum moderner Zahnheilkunde ab.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Allgemeine Vorsorge & Prophylaxe</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Regelmäßige Kontrollen und professionelle Zahnreinigung für den dauerhaften Erhalt Ihrer Zahngesundheit.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Ästhetische Zahnmedizin</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Schonendes Bleaching, unauffällige Veneers und zahnfarbene Kompositfüllungen für ein makelloses Lächeln.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Implantologie & Zahnersatz</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Präzise gesetzte Implantate und hochwertiger Zahnersatz, der sich perfekt in Ihre Zahnreihe einfügt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="termin" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-900 rounded-3xl p-8 sm:p-12 shadow-xl relative overflow-hidden text-white">
+                <div class="relative z-10 max-w-2xl mx-auto text-center space-y-4 mb-10">
+                    <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">Online-Terminanfrage</h2>
+                    <p class="text-slate-400">Wählen Sie Ihren Wunschtermin. Unser Praxisteam meldet sich umgehend zur Bestätigung bei Ihnen.</p>
+                </div>
+                
+                <form action="https://formspree.io/f/xbdbqdjr" method="POST" class="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto text-slate-900">
+                    
+                    <div class="sm:col-span-2">
+                        <label for="fullname" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Vollständiger Name</label>
+                        <input type="text" name="fullname" id="fullname" placeholder="z.B. Max Mustermann" required 
+                            class="w-full h-12 px-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">E-Mail-Adresse</label>
+                        <input type="email" name="email" id="email" placeholder="name@beispiel.de" required 
+                            class="w-full h-12 px-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition">
+                    </div>
+
+                    <div>
+                        <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Telefonnummer</label>
+                        <input type="tel" name="phone" id="phone" placeholder="+43..." required 
+                            class="w-full h-12 px-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition">
+                    </div>
+
+                    <div>
+                        <label for="treatment" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Gewünschte Behandlung</label>
+                        <select name="treatment" id="treatment" required
+                            class="w-full h-12 px-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition appearance-none">
+                            <option value="" disabled selected>Bitte wählen...</option>
+                            <option value="prophylaxe">Kontrolluntersuchung / Prophylaxe</option>
+                            <option value="schmerzen">Akute Zahnschmerzen</option>
+                            <option value="aesthetik">Zahnästhetik / Bleaching</option>
+                            <option value="beratung">Erstberatung Neupatient</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="date" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Wunschdatum</label>
+                        <input type="date" name="date" id="date" required 
+                            class="w-full h-12 px-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition">
+                    </div>
+
+                    <div class="sm:col-span-2">
+                        <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Anmerkungen (Optional)</label>
+                        <textarea name="message" id="message" rows="3" placeholder="Besondere Hinweise oder bevorzugte Uhrzeiten..." 
+                            class="w-full p-4 rounded-xl bg-white border border-transparent focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 outline-none text-sm font-medium transition"></textarea>
+                    </div>
+
+                    <div class="sm:col-span-2 pt-4">
+                        <button type="submit" class="w-full h-14 bg-brand-600 hover:bg-brand-700 text-white text-base font-semibold rounded-xl shadow-md tracking-medium transition">
+                            Anfrage verbindlich absenden
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="bg-slate-900 text-slate-400 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+            <div class="space-y-4">
+                <h3 class="text-white text-base font-bold">{{CLINIC_NAME}}</h3>
+                <p>Moderne Zahnarztpraxis für die ganze Familie in {{CLINIC_CITY}}.</p>
+                <p class="text-xs text-slate-500">&copy; 2026 {{CLINIC_NAME}}. Alle Rechte vorbehalten.</p>
+            </div>
+            <div class="space-y-3">
+                <h4 class="text-white font-semibold">Kontaktmöglichkeiten</h4>
+                <p class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <a href="tel:{{CLINIC_PHONE}}" class="hover:text-white transition">{{CLINIC_PHONE}}</a>
+                </p>
+                <p class="flex items-center gap-2">
+                    <svg class="w-4 h-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <a href="mailto:{{CLINIC_EMAIL}}" class="hover:text-white transition">{{CLINIC_EMAIL}}</a>
+                </p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-semibold">Sprechzeiten</h4>
+                <p>Montag - Donnerstag: 08:00 - 18:00 Uhr</p>
+                <p>Freitag: 08:00 - 14:00 Uhr</p>
+                <p class="text-xs text-slate-500">Termine nach telefonischer Vereinbarung.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
